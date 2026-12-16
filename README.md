@@ -1,8 +1,4 @@
 <div align="center">
-  
- <img src="https://raw.githubusercontent.com/marniswamy/my-profile/master/assets/css/images/myprofile.png" alt="Marni Ayyappa Swamy" width="150" height="150" style="border-radius: 50%; object-fit: cover;" />
-
-
 
   <h1>Hello, I'm Ayyappa Swamy Marni 👋</h1>
 
