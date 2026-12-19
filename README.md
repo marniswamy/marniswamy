@@ -56,7 +56,7 @@
 
 <p align="center">
   <a href="https://github.com/marniswamy">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=marniswamy&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=marniswamy&theme=tokyonight&hide_border=true&border_radius=5" alt="GitHub Streak" />
   </a>
 </p>
 <p align="center">
