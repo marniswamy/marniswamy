@@ -39,48 +39,6 @@ Mobile apps     →  Hybrid applications for web and native platforms
 AI-assisted UX  →  Smarter workflows with intuitive interfaces
 ```
 
-## 🛠️ Tech Stack
-
-<p align="center">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  </a>
-  <a href="https://reactjs.org/" target="_blank">
-    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_components" target="_blank">
-    <img src="https://img.shields.io/badge/Web_Components-FF6B6B?style=for-the-badge&logo=webcomponents.org&logoColor=white" alt="Web Components" />
-  </a>
-  <a href="https://ionicframework.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Hybrid_Mobile_Apps-3880FF?style=for-the-badge&logo=ionic&logoColor=white" alt="Hybrid Mobile Apps" />
-  </a>
-  <a href="https://openai.com/" target="_blank">
-    <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-  </a>
-  <a href="https://github.com/features/copilot" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-  </a>
-  <a href="https://huggingface.co/" target="_blank">
-    <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  </a>
-  <a href="https://python.langchain.com/" target="_blank">
-    <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  </a>
-</p>
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <a href="https://github.com/marniswamy">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=marniswamy&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marniswamy&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" alt="Top languages" />
-</p>
-
----
 
 <div align="center">
   <strong>Open to meaningful collaborations and thoughtful product ideas.</strong>
